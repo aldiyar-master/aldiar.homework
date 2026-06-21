@@ -1,0 +1,66 @@
+.box {
+    background-color: white;
+    position: absolute;
+    color: BLACK;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    height: fit-content;
+    flex-direction: column;
+}
+
+.avatar {
+    top: 5vh;
+    left: 5vw;
+    width: 15vw;
+    height: 25vh;
+}
+
+.name {
+    top: 5vh;
+    left: 25vw;
+    width: 50vw;
+    height: 15vh;
+}
+
+.center {
+    top: 25vh;
+    right: 50vw;
+    transform: translate(50%, 0%);
+    width: 50vw;
+    height: 50vh;
+}
+
+body {
+    background: rgb(69, 0, 121);
+    color: white;
+}
+
+.dark {
+    background: rgb(0, 0, 0);
+    color: white;
+}
+
+.gif {
+    width: 10vw;
+    height: 15vh;
+}
+
+.text {
+    width: 45vw;
+    height: 30vh;
+    margin: 5%;
+}
+
+.block {
+    display: none;
+}
+
+.counter {
+    top: 45vh;
+    left: 5vw;
+    width: 15vw;
+    height: 25vh;
+}
